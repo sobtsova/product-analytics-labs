@@ -16,4 +16,4 @@ https://public.tableau.com/app/profile/sofiia.sobtsova/viz/AcquisitionMonetizati
 - середня тривалість сесії у хвилинах показує глибину залученості в застосунок (у квітні падала до 29,6 хв, на початку травня трохи підросла до 31,6 хв).
 - топ-5 країн за виручкою (Bar chart) показує географію основного доходу (лідери - Ukraine та United States of America).
 
-Фільтри за датою, країною та додатком прив'язані до всіх аркушів (Apply to Worksheets -> All Using This Data Source), у налаштуваннях публікації увімкнено Show Sheets.
+Фільтри за датою, країною та додатком прив'язані до всіх аркушів (Apply to Worksheets - All Using This Data Source), у налаштуваннях публікації увімкнено Show Sheets.
